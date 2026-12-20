@@ -6973,3 +6973,11 @@ ink_cold_store_source_policy_test: phony
 /home/ssantos/Strata-msi-mainline-validation-20261220/engine/tests/core/ink_cold_store_source_policy_test.cpp:43:        const auto p = make_cold_store_source_policy(true, false, 2.0, 2 * GiB, 8 * GiB);
 /home/ssantos/Strata-msi-mainline-validation-20261220/engine/tests/core/watch_your_norms_test.cpp:1:#include "strata/core/watch_your_norms.hpp"
 /home/ssantos/Strata-msi-mainline-validation-20261220/engine/tests/core/watch_your_norms_test.cpp:6:using namespace strata::core::watch_your_norms;
+
+=== ADDITIONAL CPU TESTS — 2026-12-20 ===
+expert_oracle_parts_test: PASS (0.25s)
+kv_host_dma_test: PASS (0.00s)
+CTest: 2/2 passed, 0 failed.
+Combined targeted CPU tests: 4/4 passed.
+CUDA SM86 compile/link: PASS (192/192).
+Runtime GPU inference and performance: NOT TESTED.
